@@ -1,0 +1,37 @@
+@import url('https://googleapis.com');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(160deg, #6184D8, #3C0085);
+    padding: 10px;
+
+    /* --- ADD THESE THREE LINES --- */
+    display: flex;          
+    flex-direction: column; /* Keeps the title above the box */
+    justify-content: center;/* Centers content vertically */
+    align-items: center;    /* Centers content horizontally */
+}
+
+.title {
+    /* No longer need justify-content here as parent handles it */
+    color: #B118C8;
+    margin-bottom: 20px;    /* Adds space between title and box */
+}
+
+.box{
+      width: 90%;             /* Better for mobile responsiveness */
+    max-width: 400px; 
+    background-color: antiquewhite;
+    padding: 40px 30px 70px;
+    border-radius: 10px;    /* Optional: rounds the corners slightly */
+    
+    /* Remove 'margin: 50px auto' as Flexbox is now doing the centering */
+}
